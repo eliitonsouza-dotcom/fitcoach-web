@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html, body { height: 100%; background: #090909; color: #f5f5f5; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  input, textarea, select { outline: none; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #111; }
+  ::-webkit-scrollbar-thumb { background: #303030; border-radius: 3px; }
+}
+
+@layer utilities {
+  .glow-orange { box-shadow: 0 0 20px rgba(255,159,69,0.25); }
+  .glow-orange-sm { box-shadow: 0 0 10px rgba(255,159,69,0.15); }
+}
